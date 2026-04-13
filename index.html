@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Персональное портфолио разработчика</title>
+    <meta
+      name="description"
+      content="Персональное портфолио (визитная карточка) разработчика: навыки, опыт, проекты и контакты."
+    />
+    <meta name="author" content="Имя Фамилия" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Персональное портфолио разработчика" />
+    <meta
+      property="og:description"
+      content="Навыки, опыт, проекты и контакты разработчика."
+    />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Персональное портфолио разработчика" />
+    <meta
+      name="twitter:description"
+      content="Навыки, опыт, проекты и контакты разработчика."
+    />
+
+    <!-- Structured data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Имя Фамилия",
+        "jobTitle": "Frontend / Full-stack разработчик",
+        "email": "hello@example.com",
+        "url": "/",
+        "sameAs": ["https://github.com/", "https://t.me/", "https://vk.com/"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
